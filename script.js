@@ -1,0 +1,1 @@
+document.getElementById('heart').onclick=()=>{document.getElementById('letter').className='show';};
